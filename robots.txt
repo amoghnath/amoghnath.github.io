@@ -1,2 +1,4 @@
 User-agent: *
 Disallow:
+
+Sitemap: https://amoghnath.github.io/sitemap.xml
